@@ -167,7 +167,7 @@
 
   "output": {
     "header": [
-      "姓名：{name}",
+      "收件人：{name}",
       "电话：{mobile}",
       "地址：{address}",
       ""
