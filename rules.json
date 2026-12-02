@@ -1,3 +1,35 @@
+{
+  "version": "1.0.1",
+  "page": {
+    "hostname": "air.1688.com",
+    "pathname": "/app/ctf-page/trade-order-detail/index.html",
+    "requiredQuery": "orderId"
+  },
+  "receiver": {
+    "itemSelectors": [
+      ".order-info-receipt-content-item",
+      ".order-info-user-content-item"
+    ],
+    "fields": {
+      "name": {
+        "labels": [
+          "收货人"
+        ]
+      },
+      "mobile": {
+        "labels": [
+          "手机"
+        ]
+      },
+      "address": {
+        "labels": [
+          "收货地址"
+        ]
+      }
+    }
+  },
+  "sensitive": {
+    "fields": [
       "name",
       "mobile",
       "address"
