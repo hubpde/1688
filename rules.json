@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "page": {
     "hostname": "air.1688.com",
     "pathname": "/app/ctf-page/trade-order-detail/index.html",
@@ -12,28 +12,18 @@
     ],
     "fields": {
       "name": {
-        "labels": [
-          "收货人"
-        ]
+        "labels": ["收货人"]
       },
       "mobile": {
-        "labels": [
-          "手机"
-        ]
+        "labels": ["手机"]
       },
       "address": {
-        "labels": [
-          "收货地址"
-        ]
+        "labels": ["收货地址"]
       }
     }
   },
   "sensitive": {
-    "fields": [
-      "name",
-      "mobile",
-      "address"
-    ],
+    "fields": ["name", "mobile", "address"],
     "maskedPattern": "\\*+",
     "showSelector": ".icon-eyes-open, [title=\"显示脱敏信息\"]",
     "waitAfterClick": 900,
@@ -42,9 +32,7 @@
   },
   "buyerMessage": {
     "panelSelector": ".panel-box",
-    "labels": [
-      "买家留言"
-    ],
+    "labels": ["买家留言"],
     "valueSelector": ".buyer-feedback-view"
   },
   "goods": {
@@ -61,34 +49,25 @@
     ],
     "fields": {
       "productNo": {
-        "labels": [
-          "货号"
-        ]
+        "labels": ["货号"]
       },
       "color": {
-        "labels": [
-          "颜色"
-        ]
+        "labels": ["颜色"]
       },
       "size": {
-        "labels": [
-          "尺寸",
-          "尺码"
-        ]
+        "labels": ["尺寸", "尺码"]
       },
       "quantity": {
         "selectors": [
           "order-table-number",
           ".order-table-number"
         ],
-        "pureNumberFallback": false
+        "pureNumberFallback": true
       }
     }
   },
   "wordList": {
-    "applyTo": [
-      "color"
-    ]
+    "applyTo": ["color"]
   },
   "specialRules": [
     {
@@ -100,8 +79,8 @@
       "applyWordList": true,
       "removeRepeatedProductNo": false,
       "formats": {
-        "withSize": "{color} / {size}",
-        "withoutSize": "{color}"
+        "withSize": "{color} / {size} / {quantity}{unit}",
+        "withoutSize": "{color} / {quantity}{unit}"
       }
     }
   ],
@@ -110,8 +89,8 @@
     "applyWordList": true,
     "removeRepeatedProductNo": true,
     "formats": {
-      "withSize": "{productNo} / {color} / {size}",
-      "withoutSize": "{productNo} / {color}"
+      "withSize": "{productNo} / {color} / {size} / {quantity}{unit}",
+      "withoutSize": "{productNo} / {color} / {quantity}{unit}"
     }
   },
   "sort": [
